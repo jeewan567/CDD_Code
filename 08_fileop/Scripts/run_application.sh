@@ -7,7 +7,7 @@ run_application()
 
 	if [ $ans = y ]
 	then
-		#mknod /dev/myDev c $1 0 
+		mknod /dev/myDev c $1 0 
 		if ( ../app )
 		then
 			printf "%s\n" "application_run successfully\n"

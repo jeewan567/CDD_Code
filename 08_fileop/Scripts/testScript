@@ -24,26 +24,27 @@ do
 
 	mainMenu
 	case $? in
+
 		1)
-			build_application
-			;;
-		2)
-			run_application 
-			;;
-		3)
 			buildDriver
 			;;
-		4)
+		2)
 			insertDriver
 			;;
-		5)
+		3)
 			watchDriver
 			;;
-		6)
+		4)
 			objdumpshowsections
 			;;
-		7)	
+		5)	
 			objdumpdisassembly
+			;;
+		6)
+			build_application
+			;;
+		7)
+			run_application $1 
 			;;
 		8)
 			removeDriver

@@ -1,0 +1,17 @@
+#! /bin/bash
+
+
+mainMenu()
+{
+	echo "____MAIN MENU____"
+	echo "1. Build Driver"
+	echo "2. Insert Driver"
+	echo "3. Watch Driver"
+	echo "4. Remove Driver"
+	echo "5. Exit "
+	echo "Please enter your choice"
+	read ch
+	return $ch
+
+
+}

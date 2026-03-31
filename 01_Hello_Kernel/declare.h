@@ -1,0 +1,4 @@
+MODULE_LICENSE("GPL");
+MODULE_AUTHOR("Rohit");
+MODULE_DESCRIPTION("CHaracter Device Driver");
+

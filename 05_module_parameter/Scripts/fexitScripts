@@ -1,0 +1,22 @@
+#! /bin/bash
+
+
+exitScripts()
+{
+	echo "Do you want to Exit from Scripts y/n"
+        read ans
+        if [ $ans = y ]
+        then
+		exit
+
+	elif [ $ans = n ] 
+        then
+                echo "Exit From Exit Scripts"
+                echo
+        else
+                echo "Sorry $ans not recognized. Plese Enter y or n only"
+                echo
+    
+        fi
+
+}

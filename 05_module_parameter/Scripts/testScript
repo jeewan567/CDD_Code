@@ -1,0 +1,35 @@
+#! /bin/bash
+
+source ./fmainMenu
+source ./fbuildDriver
+source ./finsertDriver
+source ./fwatchDriver
+source ./fremoveDriver
+source ./fexitScripts
+
+while true
+do 
+
+	mainMenu
+	case $? in
+		1)
+			buildDriver
+			;;
+		2)
+			insertDriver
+			;;
+		3)
+			watchDriver
+			;;
+		4)
+			removeDriver
+			;;
+		5)
+			exitScripts
+			;;
+		*)
+			echo "ERROR: Invalid choice..."
+
+
+	esac
+done 

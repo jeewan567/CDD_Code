@@ -1,0 +1,21 @@
+#! /bin/bash
+
+
+mainMenu()
+{
+	echo "____MAIN MENU____"
+	echo "1. Build Driver"
+	echo "2. Insert Driver"
+	echo "3. Watch Driver"
+	echo "4. objdumpshowsections"
+	echo "5. objdumpdiassably"
+	echo "6. Build Application"
+	echo "7. run Application"
+	echo "8. Remove Driver"
+	echo "0. Exit "
+	echo "Please enter your choice"
+	read ch
+	return $ch
+
+
+}

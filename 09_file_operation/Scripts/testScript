@@ -1,0 +1,60 @@
+#! /bin/bash
+
+source ./build_application.sh
+source ./run_application.sh
+source ./fmainMenu
+source ./fbuildDriver
+source ./finsertDriver
+source ./fwatchDriver
+source ./fremoveDriver
+source ./fexitScripts
+
+objdumpshowsections()
+{
+	objdump -h cdd.ko
+}
+objdumpdisassembly()
+{
+         objdump cdd.ko -d -j .modinfo
+}
+
+
+while true
+do 
+
+	mainMenu
+	case $? in
+
+		1)
+			buildDriver
+			;;
+		2)
+			insertDriver
+			;;
+		3)
+			watchDriver
+			;;
+		4)
+			objdumpshowsections
+			;;
+		5)	
+			objdumpdisassembly
+			;;
+		6)
+			build_application
+			;;
+		7)
+			run_application $1 
+			;;
+		8)
+			removeDriver
+			;;
+		0)
+			exitScripts
+			;;
+		*)
+			echo "ERROR: Invalid choice..."
+
+
+	esac
+done 
